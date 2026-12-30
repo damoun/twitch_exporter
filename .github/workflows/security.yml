@@ -9,7 +9,7 @@ on:
 
 jobs:
   security:
-    uses: damoun/.github/.github/workflows/security.yml@9434c1a64d428e24729db1cf95a4463e00b1981e # main
+    uses: damoun/.github/.github/workflows/security.yml@bd9f4c5c569d877ec3e75d7f9fc840c5898752e2 # main
     permissions:
       contents: read
       security-events: write
